@@ -1,0 +1,55 @@
+# EasyEntry - Main .gitignore
+
+# ===== CRITICAL: NEVER COMMIT THESE =====
+# Environment files with secrets
+**/.env
+**/.env.local
+**/.env.*.local
+server/.env
+ai-service/.env
+
+# ===== Dependencies =====
+node_modules/
+__pycache__/
+*.py[cod]
+
+# ===== Build outputs =====
+dist/
+dist-ssr/
+build/
+*.local
+
+# ===== AI Service =====
+ai-service/runs/
+ai-service/debug_received_image.jpg
+
+# ===== Logs =====
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ===== Editor =====
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== Documentation =====
+# Ignore all .md files except README.md
+*.md
+!README.md
+
+# ===== Keep these example files =====
+!**/.env.example
