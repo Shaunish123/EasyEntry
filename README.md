@@ -323,7 +323,7 @@ Live data, historical logs, CSV export, QR generator
 
 ## 🤝 Contributing
 
-This is an internal project. For feature requests or bug reports, contact the development team.
+This is an internal project.
 
 ---
 
@@ -349,14 +349,6 @@ Internal Use Only - Not for public distribution.
 
 ---
 
-## 📞 Support
 
-For technical support:
-1. Check [QUICK_START.md](QUICK_START.md)
-2. Review [DEPLOYMENT.md](DEPLOYMENT.md)
-3. See [SECURITY_IMPLEMENTATION.md](SECURITY_IMPLEMENTATION.md)
-4. Contact system administrator
-
----
 
 **Built with ❤️ for seamless access control**
